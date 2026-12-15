@@ -3,7 +3,7 @@
 
 package:
   name: r-lightparser
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e6203b127764ac0af872c513cde8dd3c2e2461400e6a151ec771f88a45d7d49c
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
